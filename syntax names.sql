@@ -1,0 +1,18 @@
+-- SELECT
+-- ORDER BY
+-- DELETE
+-- DROP
+-- UPDATE
+-- DESC
+-- ASC
+-- DESCRIBE 
+-- SHOW
+-- ALTER
+-- INSERT INTO
+-- CREATE
+-- GROUP BY
+-- SET 
+-- ADD 
+-- SUM()
+-- AVG()
+-- COUNT()

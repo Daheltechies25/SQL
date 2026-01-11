@@ -38,6 +38,8 @@ select `Order ID`, Region, Sales
 from superstore_sales
 order by Sales desc;
 
+-- AGGREGATES
+
 -- EXERCISE 12  check for total sales
 
 select sum(Sales) as total_sales
@@ -65,6 +67,47 @@ group by Region;
 
 -- EXERCISE 16 total sales by category
 -- use superstore_db ;
-select Category, sum(Sales) as total_sales_category
-from superstore_sales
-group by Category;
+
+-- select Category, sum(Sales) as total_sales_category
+-- from superstore_sales
+-- group by Category;
+
+-- EXERCISE 17 ---aggregates in MYSQL
+
+-- check for maximum or minimum sales in superstore
+-- use superstore_db;
+select
+	max(sales) as max_sale,
+    min(sales) as min_sales
+from superstore_sales;
+
+
+-- JOINS IN MYSQL
+
+-- INNER JOIN 
+
+select * from superstore_sales;
+describe superstore_sales;
+
+-- orders (orderID, OrderDate, ship_mode, ship_date)
+-- customers (customerID, CustomerName, segment, country, city, state, region)
+-- products (productID, productName, category, sub-category)
+-- sales (sales, quantity, discount, profit)
+
+-- EXERCISE 18 inner joins - show us sales + customers (show order, customer name, sales)
+
+use superstore_db;
+describe superstore_sales;
+
+select 
+	s.`Order ID`,
+    c.`Customer Name`,
+    s.Sales
+from superstore_sales s 
+inner join `Customer Name` c
+on s.`Customer ID` = c.`Customer ID`;
+
+
+
+
+
